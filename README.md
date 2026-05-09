@@ -31,12 +31,11 @@
 
 | Project | Tech | Impact |
 |---------|------|--------|
-| [Fleet Master Pro](https://github.com/rohankurne16) | Spring Boot · React · Google Maps | Live GPS fleet tracking |
+| [Fleet Master Pro](https://github.com/rohankurne16/Fleet-Master-Pro) | Spring Boot · React · Google Maps | Live GPS fleet tracking |
 | [PharmaCare](https://github.com/rohankurne16/PharmaCare) | Java · JSP · MySQL | 80% stock visibility boost |
-| [Smart Library](https://github.com/rohankurne16) | IoT · Android · Raspberry Pi | 92% effort reduction |
+| [Smart Library](https://github.com/rohankurne16/Smart-Library) | IoT · Android · Raspberry Pi | 92% effort reduction |
 
 ---
-
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=rohankurne16&theme=default_repocard&hide_border=true&include_all_commits=false&count_private=false)<br/>
