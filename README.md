@@ -47,5 +47,11 @@
 ![](https://streak-stats.demolab.com/?user=rohankurne16&theme=default_repocard&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=rohankurne16&theme=default_repocard&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
+## 🌐 Connect With Me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohan-kurne-904761294/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rohankurne12@gmail.com)
+[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white)](https://github.com/rohankurne16)
+
+[![](https://komarev.com/ghpvc/?username=rohankurne16&color=blue)](https://visitcount.itsvg.in)
 
