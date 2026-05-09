@@ -1,3 +1,15 @@
+# Hi, I'm Rohan Kurne 👋
+### Full Stack Developer | Java · Spring Boot · React · PHP
+
+🔭 Currently working at **Ultronyc, Satara** — building full stack 
+   web apps, ERP systems, and e-commerce platforms using Java & PHP.
+
+🌱 Currently learning: Microservices · Cloud Deployment · React Advanced
+
+💬 Ask me about: Java · Spring Boot · REST APIs · MySQL · Raspberry Pi
+
+
+
 # 💫 About Me:
 ## 🚀 About Me<br><br>🔭 I’m currently working on  <br>Full Stack Java Development using Spring Boot, React, and REST APIs, along with real-time IoT-based systems.<br><br>👯 I’m looking to collaborate on  <br>Full Stack Projects, Java-based applications, IoT + Web integrations, and real-world problem-solving systems.<br><br>🤝 I’m looking for help with  <br>Advanced system design, scalable backend architecture, and optimizing real-time applications.<br><br>🌱 I’m currently learning  <br>Spring Boot (Advanced), Microservices, React Optimization, and Cloud Deployment.<br><br>💬 Ask me about  <br>Java, Spring Boot, JSP/Servlets, REST APIs, MySQL, Raspberry Pi, and Full Stack Development.<br><br>⚡ Fun fact  <br>I build real-world systems like biometric attendance & smart hospital solutions and also lead trekking & heritage conservation initiatives 🚶‍♂️🏔️
 
