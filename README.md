@@ -1,4 +1,4 @@
-# Hi, I'm Rohan Kurne 👋
+# Hi, I'm Rohan Kurnee 👋
 ### Full Stack Developer | Java · Spring Boot · React · PHP
 
 🔭 Currently working at **Ultronyc, Satara** — building full stack 
