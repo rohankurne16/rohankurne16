@@ -19,10 +19,10 @@
 
 ## 💼 Experience
 
-🏢 **Full Stack Developer** — Ultronyc, Satara *(March 2026 – Present)*
+🏢 **Full Stack Developer** — Ultronyc, Satara *(Sep 2025 – Present)*
 - Java & PHP based web apps, ERP, e-commerce, deployment & testing
 
-💻 **Java Full Stack Intern** — Do It Infosystem *(March 2025 – March 2026)*
+💻 **Java Full Stack Intern** — Do It Infosystem *(Jan 2024 – Aug 2025)*
 - Spring Boot APIs, React.js, MySQL, Agile workflows
 
 ---
